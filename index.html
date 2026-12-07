@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interface Acessível</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="barra-acessibilidade" aria-label="Acessibilidade">
+    <button class="botao-controle" onclick="alterarFonte(2)">A+ Aumentar</button>
+    <button class="botao-controle" onclick="alterarFonte(-2)">A- Diminuir</button>
+    <button class="botao-leitura" id="btn-voz" onclick="lerTexto()">🔊 Ouvir Página</button>
+    <button class="botao-leitura" onclick="pararLeitura()">⏹ Parar</button>
+  </nav>
+
+  <header class="banner">
+    <h1>Guia de Segurança Digital</h1>
+    <p>Navegue com tranquilidade e proteja seus dados.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Proteja seu patrimônio</h2>
+      <p>Desconfie de mensagens urgentes pedindo transferências.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
